@@ -1,0 +1,3 @@
+for tissue in Fat Heart Hippocampus Liver Muscle; do
+    python preprocess.py $tissue
+done

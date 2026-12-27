@@ -1,0 +1,5 @@
+tmux new -s continue_pretrain
+conda activate GeneCompass
+NPROC_PER_NODE=4 bash pretraining/run_continue_pretrain_genecompass_base.sh > pretraining/continue_pretrain.log 2>&1
+Ctrl+b d #回终端
+tmux attach -t continue_pretrain #重新开启训练会话
