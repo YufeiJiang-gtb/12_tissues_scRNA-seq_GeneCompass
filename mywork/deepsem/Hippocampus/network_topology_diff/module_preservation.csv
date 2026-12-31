@@ -1,0 +1,4 @@
+tissue,celltype,group1,group2,n_common_genes,ari,mean_best_jaccard
+Hippocampus,ALL,Young,Aged,2777,0.20123247945487538,0.34743976341743815
+Hippocampus,ALL,Young,sEV,2777,0.20442880388724546,0.3557447321835746
+Hippocampus,ALL,Aged,sEV,2777,0.25992899558080057,0.28159673613201647

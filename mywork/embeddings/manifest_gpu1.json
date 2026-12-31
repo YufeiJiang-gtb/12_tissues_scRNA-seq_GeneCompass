@@ -1,0 +1,109 @@
+{
+  "h5ad_dir": "/home/s502025300013/single_cell/aging/h5ad",
+  "checkpoint": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/outputs/continue_GeneCompass_Base_merged/checkpoint-16515",
+  "token_dict": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/prior_knowledge/human_mouse_tokens.pickle",
+  "output_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings",
+  "target_cells": 27000,
+  "min_per_stratum": 0,
+  "created": "2026-12-07T22:30:21",
+  "files": [
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Stomach.h5",
+      "n_cells": 27000,
+      "n_positions": 30437956,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Stomach",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Stomach.h5ad",
+      "elapsed_sec": 4955.13,
+      "skipped": false,
+      "n_obs_original": 33863,
+      "n_obs_selected": 27000,
+      "n_obs_used": 27000,
+      "group_counts": {
+        "sEV": 8545,
+        "Aged": 9459,
+        "Young": 8996
+      },
+      "abbreviation_counts": {
+        "Neck": 3783,
+        "Chief": 4174,
+        "Isthmus": 1474,
+        "Parietal": 5340,
+        "Endocrine": 2499,
+        "Foveolar": 5949,
+        "FAP/Fib": 1545,
+        "Endo": 269,
+        "Unknown": 625,
+        "Macro": 481,
+        "ILC": 444,
+        "Mast": 306,
+        "Plasma": 49,
+        "BC": 40,
+        "Neutro": 22
+      }
+    },
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Testis.h5",
+      "n_cells": 27000,
+      "n_positions": 43086867,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Testis",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Testis.h5ad",
+      "elapsed_sec": 5186.02,
+      "skipped": false,
+      "n_obs_original": 46775,
+      "n_obs_selected": 27000,
+      "n_obs_used": 27000,
+      "group_counts": {
+        "sEV": 7732,
+        "Aged": 9766,
+        "Young": 9502
+      },
+      "abbreviation_counts": {
+        "SPC": 8577,
+        "SPG": 946,
+        "ES": 2582,
+        "RS": 13343,
+        "Unknown": 371,
+        "Macro": 127,
+        "Sertoli": 756,
+        "Stromal": 209,
+        "TC": 89
+      }
+    },
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Thymus.h5",
+      "n_cells": 20042,
+      "n_positions": 19193493,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Thymus",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Thymus.h5ad",
+      "elapsed_sec": 3471.95,
+      "skipped": false,
+      "n_obs_original": 20042,
+      "n_obs_selected": 20042,
+      "n_obs_used": 20042,
+      "group_counts": {
+        "sEV": 6220,
+        "Aged": 6718,
+        "Young": 7104
+      },
+      "abbreviation_counts": {
+        "Thymo": 9594,
+        "TC": 5812,
+        "P-Thymo": 2090,
+        "Plasma": 146,
+        "NKT": 704,
+        "P-TC": 933,
+        "BC": 251,
+        "Macro": 200,
+        "DC": 291,
+        "FAP/Fib": 21
+      }
+    }
+  ],
+  "failures": []
+}

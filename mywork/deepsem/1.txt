@@ -1,0 +1,71 @@
+nohup python train_deepsem_colon.py --tissue Colon --cosine_threshold 0.4 --n_epochs 500 --batch_size 256 --lr 2e-4 &
+python network_topology_diff.py --output_dir mywork/deepsem/Colon/network_topology_diff --names Colon \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Colon/grn --deepsem_pattern "Colon_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Colon/selected_genes.txt
+
+mkdir -p mywork/deepsem/Fat
+nohup python train_deepsem_colon.py --tissue Fat --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Fat/runlog.log 2>&1 &
+python network_topology_diff.py --output_dir mywork/deepsem/Fat/network_topology_diff --names Fat \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Fat/grn --deepsem_pattern "Fat_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Fat/selected_genes.txt
+
+mkdir -p mywork/deepsem/Heart
+nohup python train_deepsem_colon.py --tissue Heart --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Heart/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Heart/network_topology_diff --names Heart \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Heart/grn --deepsem_pattern "Heart_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Heart/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Hippocampus
+nohup python train_deepsem_colon.py --tissue Hippocampus --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Hippocampus/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Hippocampus/network_topology_diff --names Hippocampus \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Hippocampus/grn --deepsem_pattern "Hippocampus_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Hippocampus/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Kidney
+nohup python train_deepsem_colon.py --tissue Kidney --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Kidney/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Kidney/network_topology_diff --names Kidney \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Kidney/grn --deepsem_pattern "Kidney_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Kidney/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Liver
+nohup python train_deepsem_colon.py --tissue Liver --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Liver/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Liver/network_topology_diff --names Liver \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Liver/grn --deepsem_pattern "Liver_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Liver/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Lung
+nohup python train_deepsem_colon.py --tissue Lung --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Lung/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Lung/network_topology_diff --names Lung \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Lung/grn --deepsem_pattern "Lung_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Lung/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Muscle
+nohup python train_deepsem_colon.py --tissue Muscle --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Muscle/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Muscle/network_topology_diff --names Muscle \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Muscle/grn --deepsem_pattern "Muscle_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Muscle/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Spleen
+nohup python train_deepsem_colon.py --tissue Spleen --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Spleen/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Spleen/network_topology_diff --names Spleen \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Spleen/grn --deepsem_pattern "Spleen_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Spleen/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Stomach
+nohup python train_deepsem_colon.py --tissue Stomach --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Stomach/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Stomach/network_topology_diff --names Stomach \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Stomach/grn --deepsem_pattern "Stomach_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Stomach/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Testis
+nohup python train_deepsem_colon.py --tissue Testis --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Testis/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Testis/network_topology_diff --names Testis \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Testis/grn --deepsem_pattern "Testis_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Testis/selected_genes.txt &
+
+mkdir -p mywork/deepsem/Thymus
+nohup python train_deepsem_colon.py --tissue Thymus --n_epochs 400 --cosine_threshold 0.4 --batch_size 256 --lr 2e-4 > mywork/deepsem/Thymus/runlog.log 2>&1 &
+nohup python network_topology_diff.py --output_dir mywork/deepsem/Thymus/network_topology_diff --names Thymus \
+  --network_source deepsem --deepsem_dir mywork/deepsem/Thymus/grn --deepsem_pattern "Thymus_{group}/GRN_inference_result_299.tsv" \
+  --deepsem_topk 0 --in_memory --overwrite --node_list mywork/deepsem/Thymus/selected_genes.txt &
+  

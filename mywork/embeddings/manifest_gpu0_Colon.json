@@ -1,0 +1,46 @@
+{
+  "h5ad_dir": "/home/s502025300013/single_cell/aging/h5ad",
+  "checkpoint": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/outputs/continue_GeneCompass_Base_merged/checkpoint-16515",
+  "token_dict": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/prior_knowledge/human_mouse_tokens.pickle",
+  "output_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings",
+  "target_cells": 27000,
+  "min_per_stratum": 0,
+  "created": "2026-12-07T18:08:55",
+  "files": [
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Colon.h5",
+      "n_cells": 15250,
+      "n_positions": 19548973,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Colon",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Colon.h5ad",
+      "elapsed_sec": 3011.16,
+      "skipped": false,
+      "n_obs_original": 15250,
+      "n_obs_selected": 15250,
+      "n_obs_used": 15250,
+      "group_counts": {
+        "sEV": 4101,
+        "Aged": 3840,
+        "Young": 7309
+      },
+      "abbreviation_counts": {
+        "Stem": 1364,
+        "Goblet": 2031,
+        "TA": 929,
+        "Entero": 7640,
+        "Progenitor": 1492,
+        "TC": 671,
+        "EEC": 637,
+        "Tuft": 249,
+        "Macro": 28,
+        "FAP/Fib": 85,
+        "Plasma": 22,
+        "DC": 29,
+        "BC": 73
+      }
+    }
+  ],
+  "failures": []
+}

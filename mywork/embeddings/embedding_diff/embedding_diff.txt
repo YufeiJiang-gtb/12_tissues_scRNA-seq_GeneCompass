@@ -1,0 +1,56 @@
+python embedding_diff_genes.py \
+  --output_dir "mywork/embeddings/embedding_diff/euclidean" \
+  --names Colon \
+  --group1 Young --group2 Aged \
+  --mode all \
+  --metric euclidean \
+  --n_perm 1000 \
+  --in_memory
+python embedding_diff_genes.py \
+  --output_dir "mywork/embeddings/embedding_diff/euclidean" \
+  --names Colon \
+  --group1 Young --group2 sEV \
+  --mode all \
+  --metric euclidean \
+  --n_perm 1000 \
+  --in_memory
+python embedding_diff_genes.py \
+  --output_dir "mywork/embeddings/embedding_diff/euclidean" \
+  --names Colon \
+  --group1 Aged --group2 sEV \
+  --mode all \
+  --metric euclidean \
+  --n_perm 1000 \
+  --in_memory
+
+python embedding_diff_genes.py \
+  --output_dir "mywork/embeddings/embedding_diff/cosine" \
+  --names Colon \
+  --group1 Young --group2 Aged \
+  --mode all \
+  --metric cosine \
+  --n_perm 1000 \
+  --in_memory
+python embedding_diff_genes.py \
+  --output_dir "mywork/embeddings/embedding_diff/cosine" \
+  --names Colon \
+  --group1 Young --group2 sEV \
+  --mode all \
+  --metric cosine \
+  --n_perm 1000 \
+  --in_memory
+python embedding_diff_genes.py \
+  --output_dir "mywork/embeddings/embedding_diff/cosine" \
+  --names Colon \
+  --group1 Aged --group2 sEV \
+  --mode all \
+  --metric cosine \
+  --n_perm 1000 \
+  --in_memory
+
+nohup python get_cosine.py --names Fat,Heart,Hippocampus,Kidney,Liver,Lung,Muscle,Spleen,Stomach,Testis,Thymus \
+  --group1 Young --group2 Aged \
+  --mode all --in_memory &
+nohup python get_cosine.py --names Fat,Heart,Hippocampus,Kidney,Liver,Lung,Muscle,Spleen,Stomach,Testis,Thymus \
+  --group1 Young --group2 sEV \
+  --mode all --in_memory &

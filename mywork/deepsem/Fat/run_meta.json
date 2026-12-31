@@ -1,0 +1,27 @@
+{
+  "tissue": "Fat",
+  "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Fat.h5ad",
+  "embeddings_h5": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Fat.h5",
+  "tf_csv": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/embedding_diff/results/Fat_AY_top_genes.csv",
+  "target_csv": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/embedding_diff/results/Fat_target_genes.csv",
+  "target_source": "target_csv",
+  "n_targets_requested": 3000,
+  "n_targets_actual": 2693,
+  "n_tf": 317,
+  "n_nodes": 2786,
+  "net_file": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Fat/tf_target_pairs.csv",
+  "data_files": {
+    "Young": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Fat/data/Fat_Young.h5ad",
+    "Aged": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Fat/data/Fat_Aged.h5ad",
+    "sEV": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Fat/data/Fat_sEV.h5ad"
+  },
+  "groups": [
+    "Young",
+    "Aged",
+    "sEV"
+  ],
+  "max_cells": null,
+  "top_pairs": 500000,
+  "cosine_threshold": 0.4,
+  "keep_negative_edges": true
+}

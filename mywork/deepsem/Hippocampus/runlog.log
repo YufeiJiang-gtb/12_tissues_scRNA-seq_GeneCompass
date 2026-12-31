@@ -1,0 +1,1256 @@
+nohup: ignoring input
+H5 symbols       : 17526
+TF total         : 260
+TF in H5         : 260
+h5ad shape       : (28621, 21553)
+H5 genes in h5ad : 17526
+Target CSV       : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/embedding_diff/results/Hippocampus_target_genes.csv
+Target total     : 3000
+Target in H5+h5ad : 2721
+TF selected      : 260
+Nodes total      : 2887
+TF-target pairs  : 750360 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/tf_target_pairs.csv
+group Young cells=10558 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_Young.h5ad
+group Aged  cells=9385 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_Aged.h5ad
+group sEV   cells=8678 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_sEV.h5ad
+
+##########################################################################################
+Training DeepSEM: Hippocampus / Young
+data_file : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_Young.h5ad
+net_file  : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/tf_target_pairs.csv
+save_name : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/grn/Hippocampus_Young
+n_epochs  : 400
+##########################################################################################
+dir exist
+GeneCompass H5 stream:   0%|          | 0/422 [00:00<?, ?it/s]GeneCompass H5 stream:  63%|██████▎   | 267/422 [00:00<00:00, 419.12it/s]GeneCompass H5 stream:  63%|██████▎   | 267/422 [00:19<00:00, 419.12it/s]GeneCompass H5 stream:  70%|██████▉   | 295/422 [00:20<00:11, 10.62it/s] GeneCompass H5 stream:  70%|███████   | 296/422 [00:21<00:12, 10.13it/s]GeneCompass H5 stream:  74%|███████▍  | 314/422 [00:35<00:21,  5.10it/s]GeneCompass H5 stream:  75%|███████▍  | 315/422 [00:35<00:21,  4.96it/s]GeneCompass H5 stream:  77%|███████▋  | 325/422 [00:44<00:28,  3.41it/s]GeneCompass H5 stream:  78%|███████▊  | 331/422 [00:48<00:31,  2.90it/s]GeneCompass H5 stream:  79%|███████▉  | 335/422 [00:52<00:33,  2.60it/s]GeneCompass H5 stream:  80%|████████  | 338/422 [00:54<00:35,  2.36it/s]GeneCompass H5 stream:  81%|████████  | 340/422 [00:55<00:36,  2.24it/s]GeneCompass H5 stream:  81%|████████  | 342/422 [00:57<00:39,  2.03it/s]GeneCompass H5 stream:  81%|████████▏ | 343/422 [00:58<00:40,  1.96it/s]GeneCompass H5 stream:  82%|████████▏ | 344/422 [00:59<00:42,  1.85it/s]GeneCompass H5 stream:  82%|████████▏ | 345/422 [01:00<00:44,  1.72it/s]GeneCompass H5 stream:  82%|████████▏ | 346/422 [01:01<00:47,  1.59it/s]GeneCompass H5 stream:  82%|████████▏ | 347/422 [01:01<00:47,  1.59it/s]GeneCompass H5 stream:  82%|████████▏ | 348/422 [01:02<00:49,  1.50it/s]GeneCompass H5 stream:  83%|████████▎ | 349/422 [01:03<00:49,  1.49it/s]GeneCompass H5 stream:  83%|████████▎ | 350/422 [01:04<00:54,  1.32it/s]GeneCompass H5 stream:  83%|████████▎ | 351/422 [01:05<00:54,  1.31it/s]GeneCompass H5 stream:  83%|████████▎ | 352/422 [01:05<00:53,  1.31it/s]GeneCompass H5 stream:  84%|████████▎ | 353/422 [01:06<00:53,  1.29it/s]GeneCompass H5 stream:  84%|████████▍ | 354/422 [01:07<00:52,  1.28it/s]GeneCompass H5 stream:  84%|████████▍ | 355/422 [01:08<00:52,  1.28it/s]GeneCompass H5 stream:  84%|████████▍ | 356/422 [01:08<00:48,  1.37it/s]GeneCompass H5 stream:  85%|████████▍ | 357/422 [01:09<00:48,  1.35it/s]GeneCompass H5 stream:  85%|████████▍ | 358/422 [01:10<00:46,  1.37it/s]GeneCompass H5 stream:  85%|████████▌ | 359/422 [01:11<00:47,  1.31it/s]GeneCompass H5 stream:  85%|████████▌ | 360/422 [01:12<00:48,  1.29it/s]GeneCompass H5 stream:  86%|████████▌ | 361/422 [01:12<00:48,  1.25it/s]GeneCompass H5 stream:  86%|████████▌ | 362/422 [01:13<00:48,  1.23it/s]GeneCompass H5 stream:  86%|████████▌ | 363/422 [01:14<00:44,  1.32it/s]GeneCompass H5 stream:  86%|████████▋ | 364/422 [01:14<00:41,  1.39it/s]GeneCompass H5 stream:  86%|████████▋ | 365/422 [01:15<00:42,  1.33it/s]GeneCompass H5 stream:  87%|████████▋ | 366/422 [01:16<00:49,  1.14it/s]GeneCompass H5 stream:  87%|████████▋ | 367/422 [01:17<00:49,  1.11it/s]GeneCompass H5 stream:  87%|████████▋ | 368/422 [01:18<00:46,  1.16it/s]GeneCompass H5 stream:  87%|████████▋ | 369/422 [01:19<00:44,  1.19it/s]GeneCompass H5 stream:  88%|████████▊ | 370/422 [01:20<00:47,  1.09it/s]GeneCompass H5 stream:  88%|████████▊ | 371/422 [01:21<00:50,  1.02it/s]GeneCompass H5 stream:  88%|████████▊ | 372/422 [01:22<00:46,  1.07it/s]GeneCompass H5 stream:  88%|████████▊ | 373/422 [01:23<00:47,  1.02it/s]GeneCompass H5 stream:  89%|████████▊ | 374/422 [01:24<00:45,  1.05it/s]GeneCompass H5 stream:  89%|████████▉ | 375/422 [01:25<00:43,  1.08it/s]GeneCompass H5 stream:  89%|████████▉ | 376/422 [01:26<00:39,  1.16it/s]GeneCompass H5 stream:  89%|████████▉ | 377/422 [01:26<00:34,  1.29it/s]GeneCompass H5 stream:  90%|████████▉ | 378/422 [01:27<00:35,  1.26it/s]GeneCompass H5 stream:  90%|████████▉ | 379/422 [01:28<00:35,  1.21it/s]GeneCompass H5 stream:  90%|█████████ | 380/422 [01:29<00:33,  1.25it/s]GeneCompass H5 stream:  90%|█████████ | 381/422 [01:29<00:31,  1.30it/s]GeneCompass H5 stream:  91%|█████████ | 382/422 [01:30<00:28,  1.39it/s]GeneCompass H5 stream:  91%|█████████ | 383/422 [01:31<00:27,  1.40it/s]GeneCompass H5 stream:  91%|█████████ | 384/422 [01:31<00:27,  1.39it/s]GeneCompass H5 stream:  91%|█████████ | 385/422 [01:32<00:27,  1.34it/s]GeneCompass H5 stream:  91%|█████████▏| 386/422 [01:33<00:28,  1.24it/s]GeneCompass H5 stream:  92%|█████████▏| 387/422 [01:34<00:29,  1.21it/s]GeneCompass H5 stream:  92%|█████████▏| 388/422 [01:35<00:28,  1.21it/s]GeneCompass H5 stream:  92%|█████████▏| 389/422 [01:36<00:27,  1.20it/s]GeneCompass H5 stream:  92%|█████████▏| 390/422 [01:37<00:27,  1.18it/s]GeneCompass H5 stream:  93%|█████████▎| 391/422 [01:37<00:26,  1.19it/s]GeneCompass H5 stream:  93%|█████████▎| 392/422 [01:38<00:24,  1.21it/s]GeneCompass H5 stream:  93%|█████████▎| 393/422 [01:39<00:24,  1.19it/s]GeneCompass H5 stream:  93%|█████████▎| 394/422 [01:40<00:25,  1.11it/s]GeneCompass H5 stream:  94%|█████████▎| 395/422 [01:41<00:23,  1.17it/s]GeneCompass H5 stream:  94%|█████████▍| 396/422 [01:42<00:22,  1.16it/s]GeneCompass H5 stream:  94%|█████████▍| 397/422 [01:43<00:21,  1.16it/s]GeneCompass H5 stream:  94%|█████████▍| 398/422 [01:44<00:23,  1.04it/s]GeneCompass H5 stream:  95%|█████████▍| 399/422 [01:44<00:19,  1.16it/s]GeneCompass H5 stream:  95%|█████████▍| 400/422 [01:45<00:17,  1.24it/s]GeneCompass H5 stream:  95%|█████████▌| 401/422 [01:46<00:16,  1.30it/s]GeneCompass H5 stream:  95%|█████████▌| 402/422 [01:46<00:14,  1.37it/s]GeneCompass H5 stream:  95%|█████████▌| 403/422 [01:47<00:14,  1.33it/s]GeneCompass H5 stream:  96%|█████████▌| 404/422 [01:48<00:15,  1.17it/s]GeneCompass H5 stream:  96%|█████████▌| 405/422 [01:49<00:15,  1.11it/s]GeneCompass H5 stream:  96%|█████████▌| 406/422 [01:50<00:14,  1.12it/s]GeneCompass H5 stream:  96%|█████████▋| 407/422 [01:51<00:13,  1.15it/s]GeneCompass H5 stream:  97%|█████████▋| 408/422 [01:52<00:12,  1.17it/s]GeneCompass H5 stream:  97%|█████████▋| 409/422 [01:53<00:11,  1.09it/s]GeneCompass H5 stream:  97%|█████████▋| 410/422 [01:54<00:10,  1.15it/s]GeneCompass H5 stream:  97%|█████████▋| 411/422 [01:55<00:09,  1.14it/s]GeneCompass H5 stream:  98%|█████████▊| 412/422 [01:55<00:07,  1.25it/s]GeneCompass H5 stream:  98%|█████████▊| 413/422 [01:56<00:06,  1.29it/s]GeneCompass H5 stream:  98%|█████████▊| 414/422 [01:57<00:05,  1.36it/s]GeneCompass H5 stream:  98%|█████████▊| 415/422 [01:57<00:05,  1.34it/s]GeneCompass H5 stream:  99%|█████████▊| 416/422 [01:58<00:04,  1.29it/s]GeneCompass H5 stream:  99%|█████████▉| 417/422 [01:59<00:04,  1.24it/s]GeneCompass H5 stream:  99%|█████████▉| 418/422 [02:00<00:03,  1.26it/s]GeneCompass H5 stream:  99%|█████████▉| 419/422 [02:00<00:02,  1.31it/s]GeneCompass H5 stream: 100%|█████████▉| 420/422 [02:01<00:01,  1.25it/s]GeneCompass H5 stream: 100%|█████████▉| 421/422 [02:02<00:00,  1.20it/s]GeneCompass H5 stream: 100%|██████████| 422/422 [02:03<00:00,  1.30it/s]GeneCompass H5 stream: 100%|██████████| 422/422 [02:03<00:00,  3.42it/s]
+GeneCompass H5 embedding: group=Young, genes=2887, cosine_threshold=0.4000, binary_edges=8334769
+/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/downstream_tasks/grn_inference/DeepSEM-master/Model.py:200: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  adj_normalized = Tensor(np.eye(adj.shape[0])) - (adj.transpose(0, 1))
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+Finished: Young
+
+##########################################################################################
+Training DeepSEM: Hippocampus / Aged
+data_file : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_Aged.h5ad
+net_file  : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/tf_target_pairs.csv
+save_name : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/grn/Hippocampus_Aged
+n_epochs  : 400
+##########################################################################################
+dir exist
+GeneCompass H5 stream:   0%|          | 0/422 [00:00<?, ?it/s]GeneCompass H5 stream:  30%|███       | 128/422 [00:00<00:01, 211.38it/s]GeneCompass H5 stream:  36%|███▌      | 150/422 [00:13<00:32,  8.47it/s] GeneCompass H5 stream:  36%|███▌      | 151/422 [00:13<00:33,  8.09it/s]GeneCompass H5 stream:  38%|███▊      | 160/422 [00:19<00:48,  5.38it/s]GeneCompass H5 stream:  39%|███▉      | 165/422 [00:21<00:57,  4.46it/s]GeneCompass H5 stream:  40%|████      | 169/422 [00:23<01:03,  3.96it/s]GeneCompass H5 stream:  41%|████      | 171/422 [00:24<01:07,  3.73it/s]GeneCompass H5 stream:  41%|████      | 173/422 [00:25<01:13,  3.39it/s]GeneCompass H5 stream:  41%|████      | 174/422 [00:26<01:18,  3.17it/s]GeneCompass H5 stream:  41%|████▏     | 175/422 [00:27<01:25,  2.88it/s]GeneCompass H5 stream:  42%|████▏     | 176/422 [00:27<01:29,  2.76it/s]GeneCompass H5 stream:  42%|████▏     | 177/422 [00:28<01:37,  2.51it/s]GeneCompass H5 stream:  42%|████▏     | 178/422 [00:29<01:48,  2.25it/s]GeneCompass H5 stream:  42%|████▏     | 179/422 [00:29<01:53,  2.14it/s]GeneCompass H5 stream:  43%|████▎     | 180/422 [00:30<01:56,  2.07it/s]GeneCompass H5 stream:  43%|████▎     | 181/422 [00:30<02:06,  1.90it/s]GeneCompass H5 stream:  43%|████▎     | 182/422 [00:31<02:15,  1.77it/s]GeneCompass H5 stream:  43%|████▎     | 183/422 [00:32<02:16,  1.75it/s]GeneCompass H5 stream:  44%|████▎     | 184/422 [00:32<02:20,  1.69it/s]GeneCompass H5 stream:  44%|████▍     | 185/422 [00:33<02:24,  1.64it/s]GeneCompass H5 stream:  44%|████▍     | 186/422 [00:34<02:23,  1.64it/s]GeneCompass H5 stream:  44%|████▍     | 187/422 [00:34<02:21,  1.66it/s]GeneCompass H5 stream:  45%|████▍     | 188/422 [00:35<02:18,  1.69it/s]GeneCompass H5 stream:  45%|████▍     | 189/422 [00:35<02:19,  1.67it/s]GeneCompass H5 stream:  45%|████▌     | 190/422 [00:36<02:08,  1.80it/s]GeneCompass H5 stream:  45%|████▌     | 191/422 [00:37<02:24,  1.60it/s]GeneCompass H5 stream:  45%|████▌     | 192/422 [00:37<02:25,  1.59it/s]GeneCompass H5 stream:  46%|████▌     | 193/422 [00:38<02:26,  1.56it/s]GeneCompass H5 stream:  46%|████▌     | 194/422 [00:39<02:21,  1.61it/s]GeneCompass H5 stream:  46%|████▌     | 195/422 [00:39<02:19,  1.63it/s]GeneCompass H5 stream:  46%|████▋     | 196/422 [00:40<02:14,  1.68it/s]GeneCompass H5 stream:  47%|████▋     | 197/422 [00:40<02:13,  1.69it/s]GeneCompass H5 stream:  47%|████▋     | 198/422 [00:41<02:30,  1.49it/s]GeneCompass H5 stream:  47%|████▋     | 199/422 [00:42<02:19,  1.60it/s]GeneCompass H5 stream:  47%|████▋     | 200/422 [00:42<02:15,  1.64it/s]GeneCompass H5 stream:  48%|████▊     | 201/422 [00:43<02:04,  1.77it/s]GeneCompass H5 stream:  48%|████▊     | 202/422 [00:43<01:52,  1.96it/s]GeneCompass H5 stream:  48%|████▊     | 203/422 [00:43<01:43,  2.11it/s]GeneCompass H5 stream:  48%|████▊     | 204/422 [00:44<01:46,  2.05it/s]GeneCompass H5 stream:  49%|████▊     | 205/422 [00:45<01:47,  2.02it/s]GeneCompass H5 stream:  49%|████▉     | 206/422 [00:45<01:41,  2.12it/s]GeneCompass H5 stream:  49%|████▉     | 207/422 [00:45<01:42,  2.10it/s]GeneCompass H5 stream:  49%|████▉     | 208/422 [00:46<01:39,  2.15it/s]GeneCompass H5 stream:  50%|████▉     | 209/422 [00:46<01:41,  2.09it/s]GeneCompass H5 stream:  50%|████▉     | 210/422 [00:47<01:45,  2.01it/s]GeneCompass H5 stream:  50%|█████     | 211/422 [00:47<01:49,  1.92it/s]GeneCompass H5 stream:  50%|█████     | 212/422 [00:48<01:52,  1.87it/s]GeneCompass H5 stream:  50%|█████     | 213/422 [00:49<02:03,  1.69it/s]GeneCompass H5 stream:  51%|█████     | 214/422 [00:49<02:04,  1.67it/s]GeneCompass H5 stream:  51%|█████     | 215/422 [00:50<02:00,  1.72it/s]GeneCompass H5 stream:  51%|█████     | 216/422 [00:50<01:56,  1.76it/s]GeneCompass H5 stream:  51%|█████▏    | 217/422 [00:51<01:55,  1.77it/s]GeneCompass H5 stream:  52%|█████▏    | 218/422 [00:52<01:53,  1.79it/s]GeneCompass H5 stream:  52%|█████▏    | 219/422 [00:52<01:51,  1.82it/s]GeneCompass H5 stream:  52%|█████▏    | 220/422 [00:53<01:52,  1.79it/s]GeneCompass H5 stream:  52%|█████▏    | 221/422 [00:53<01:49,  1.84it/s]GeneCompass H5 stream:  53%|█████▎    | 222/422 [00:54<01:54,  1.75it/s]GeneCompass H5 stream:  53%|█████▎    | 223/422 [00:54<01:55,  1.72it/s]GeneCompass H5 stream:  53%|█████▎    | 224/422 [00:55<01:48,  1.82it/s]GeneCompass H5 stream:  53%|█████▎    | 225/422 [00:55<01:40,  1.97it/s]GeneCompass H5 stream:  54%|█████▎    | 226/422 [00:56<01:48,  1.80it/s]GeneCompass H5 stream:  54%|█████▍    | 227/422 [00:57<02:01,  1.61it/s]GeneCompass H5 stream:  54%|█████▍    | 228/422 [00:57<01:54,  1.70it/s]GeneCompass H5 stream:  54%|█████▍    | 229/422 [00:58<01:57,  1.65it/s]GeneCompass H5 stream:  55%|█████▍    | 230/422 [00:59<01:59,  1.60it/s]GeneCompass H5 stream:  55%|█████▍    | 231/422 [00:59<02:04,  1.54it/s]GeneCompass H5 stream:  55%|█████▍    | 232/422 [01:00<02:00,  1.57it/s]GeneCompass H5 stream:  55%|█████▌    | 233/422 [01:01<02:01,  1.56it/s]GeneCompass H5 stream:  55%|█████▌    | 234/422 [01:01<01:56,  1.62it/s]GeneCompass H5 stream:  56%|█████▌    | 235/422 [01:02<02:04,  1.50it/s]GeneCompass H5 stream:  56%|█████▌    | 236/422 [01:02<01:55,  1.61it/s]GeneCompass H5 stream:  56%|█████▌    | 237/422 [01:03<01:51,  1.66it/s]GeneCompass H5 stream:  56%|█████▋    | 238/422 [01:04<01:55,  1.59it/s]GeneCompass H5 stream:  57%|█████▋    | 239/422 [01:04<01:46,  1.72it/s]GeneCompass H5 stream:  57%|█████▋    | 240/422 [01:05<01:46,  1.72it/s]GeneCompass H5 stream:  57%|█████▋    | 241/422 [01:05<01:38,  1.84it/s]GeneCompass H5 stream:  57%|█████▋    | 242/422 [01:06<01:30,  2.00it/s]GeneCompass H5 stream:  58%|█████▊    | 243/422 [01:06<01:27,  2.04it/s]GeneCompass H5 stream:  58%|█████▊    | 244/422 [01:06<01:24,  2.10it/s]GeneCompass H5 stream:  58%|█████▊    | 245/422 [01:07<01:24,  2.09it/s]GeneCompass H5 stream:  58%|█████▊    | 246/422 [01:07<01:20,  2.20it/s]GeneCompass H5 stream:  59%|█████▊    | 247/422 [01:08<01:25,  2.04it/s]GeneCompass H5 stream:  59%|█████▉    | 248/422 [01:09<01:37,  1.79it/s]GeneCompass H5 stream:  59%|█████▉    | 249/422 [01:09<01:31,  1.88it/s]GeneCompass H5 stream:  59%|█████▉    | 250/422 [01:10<01:28,  1.93it/s]GeneCompass H5 stream:  59%|█████▉    | 251/422 [01:10<01:32,  1.86it/s]GeneCompass H5 stream:  60%|█████▉    | 252/422 [01:11<01:31,  1.87it/s]GeneCompass H5 stream:  60%|█████▉    | 253/422 [01:11<01:31,  1.86it/s]GeneCompass H5 stream:  60%|██████    | 254/422 [01:12<01:47,  1.57it/s]GeneCompass H5 stream:  60%|██████    | 255/422 [01:13<01:46,  1.57it/s]GeneCompass H5 stream:  61%|██████    | 256/422 [01:13<01:39,  1.67it/s]GeneCompass H5 stream:  61%|██████    | 257/422 [01:14<01:32,  1.77it/s]GeneCompass H5 stream:  61%|██████    | 258/422 [01:14<01:30,  1.82it/s]GeneCompass H5 stream:  61%|██████▏   | 259/422 [01:15<01:28,  1.83it/s]GeneCompass H5 stream:  62%|██████▏   | 260/422 [01:15<01:27,  1.85it/s]GeneCompass H5 stream:  62%|██████▏   | 261/422 [01:16<01:27,  1.85it/s]GeneCompass H5 stream:  62%|██████▏   | 262/422 [01:16<01:27,  1.82it/s]GeneCompass H5 stream:  62%|██████▏   | 263/422 [01:17<01:24,  1.88it/s]GeneCompass H5 stream:  63%|██████▎   | 264/422 [01:18<01:25,  1.84it/s]GeneCompass H5 stream:  63%|██████▎   | 265/422 [01:18<01:29,  1.75it/s]GeneCompass H5 stream:  63%|██████▎   | 266/422 [01:19<01:35,  1.63it/s]GeneCompass H5 stream:  63%|██████▎   | 267/422 [01:19<01:13,  2.11it/s]GeneCompass H5 stream: 100%|██████████| 422/422 [01:19<00:00,  5.31it/s]
+GeneCompass H5 embedding: group=Aged, genes=2887, cosine_threshold=0.4000, binary_edges=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+Finished: Aged
+
+##########################################################################################
+Training DeepSEM: Hippocampus / sEV
+data_file : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_sEV.h5ad
+net_file  : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/tf_target_pairs.csv
+save_name : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/grn/Hippocampus_sEV
+n_epochs  : 400
+##########################################################################################
+dir exist
+GeneCompass H5 stream:   0%|          | 0/422 [00:00<?, ?it/s]GeneCompass H5 stream:   0%|          | 1/422 [00:00<05:31,  1.27it/s]GeneCompass H5 stream:   0%|          | 2/422 [00:01<05:06,  1.37it/s]GeneCompass H5 stream:   1%|          | 3/422 [00:02<05:10,  1.35it/s]GeneCompass H5 stream:   1%|          | 4/422 [00:02<05:08,  1.35it/s]GeneCompass H5 stream:   1%|          | 5/422 [00:03<05:12,  1.34it/s]GeneCompass H5 stream:   1%|▏         | 6/422 [00:04<04:48,  1.44it/s]GeneCompass H5 stream:   2%|▏         | 7/422 [00:04<04:28,  1.54it/s]GeneCompass H5 stream:   2%|▏         | 8/422 [00:05<04:13,  1.63it/s]GeneCompass H5 stream:   2%|▏         | 9/422 [00:06<04:12,  1.64it/s]GeneCompass H5 stream:   2%|▏         | 10/422 [00:06<03:49,  1.79it/s]GeneCompass H5 stream:   3%|▎         | 11/422 [00:07<04:12,  1.63it/s]GeneCompass H5 stream:   3%|▎         | 12/422 [00:07<04:11,  1.63it/s]GeneCompass H5 stream:   3%|▎         | 13/422 [00:08<04:02,  1.69it/s]GeneCompass H5 stream:   3%|▎         | 14/422 [00:08<03:59,  1.70it/s]GeneCompass H5 stream:   4%|▎         | 15/422 [00:09<04:00,  1.69it/s]GeneCompass H5 stream:   4%|▍         | 16/422 [00:10<03:58,  1.70it/s]GeneCompass H5 stream:   4%|▍         | 17/422 [00:10<04:01,  1.67it/s]GeneCompass H5 stream:   4%|▍         | 18/422 [00:11<04:16,  1.57it/s]GeneCompass H5 stream:   5%|▍         | 19/422 [00:11<04:00,  1.68it/s]GeneCompass H5 stream:   5%|▍         | 20/422 [00:12<04:05,  1.64it/s]GeneCompass H5 stream:   5%|▍         | 21/422 [00:13<03:52,  1.72it/s]GeneCompass H5 stream:   5%|▌         | 22/422 [00:13<04:08,  1.61it/s]GeneCompass H5 stream:   5%|▌         | 23/422 [00:14<04:00,  1.66it/s]GeneCompass H5 stream:   6%|▌         | 24/422 [00:14<03:42,  1.79it/s]GeneCompass H5 stream:   6%|▌         | 25/422 [00:15<03:52,  1.71it/s]GeneCompass H5 stream:   6%|▌         | 26/422 [00:16<03:47,  1.74it/s]GeneCompass H5 stream:   6%|▋         | 27/422 [00:16<03:47,  1.74it/s]GeneCompass H5 stream:   7%|▋         | 28/422 [00:17<03:39,  1.80it/s]GeneCompass H5 stream:   7%|▋         | 29/422 [00:17<03:59,  1.64it/s]GeneCompass H5 stream:   7%|▋         | 30/422 [00:18<03:55,  1.66it/s]GeneCompass H5 stream:   7%|▋         | 31/422 [00:19<03:51,  1.69it/s]GeneCompass H5 stream:   8%|▊         | 32/422 [00:19<04:20,  1.50it/s]GeneCompass H5 stream:   8%|▊         | 33/422 [00:20<05:05,  1.27it/s]GeneCompass H5 stream:   8%|▊         | 34/422 [00:21<05:02,  1.28it/s]GeneCompass H5 stream:   8%|▊         | 35/422 [00:22<05:00,  1.29it/s]GeneCompass H5 stream:   9%|▊         | 36/422 [00:23<04:58,  1.29it/s]GeneCompass H5 stream:   9%|▉         | 37/422 [00:24<05:00,  1.28it/s]GeneCompass H5 stream:   9%|▉         | 38/422 [00:24<04:50,  1.32it/s]GeneCompass H5 stream:   9%|▉         | 39/422 [00:25<04:42,  1.36it/s]GeneCompass H5 stream:   9%|▉         | 40/422 [00:26<04:34,  1.39it/s]GeneCompass H5 stream:  10%|▉         | 41/422 [00:26<04:34,  1.39it/s]GeneCompass H5 stream:  10%|▉         | 42/422 [00:27<04:17,  1.47it/s]GeneCompass H5 stream:  10%|█         | 43/422 [00:28<04:30,  1.40it/s]GeneCompass H5 stream:  10%|█         | 44/422 [00:28<04:14,  1.48it/s]GeneCompass H5 stream:  11%|█         | 45/422 [00:29<04:14,  1.48it/s]GeneCompass H5 stream:  11%|█         | 46/422 [00:30<04:13,  1.48it/s]GeneCompass H5 stream:  11%|█         | 47/422 [00:30<04:19,  1.44it/s]GeneCompass H5 stream:  11%|█▏        | 48/422 [00:31<04:32,  1.37it/s]GeneCompass H5 stream:  12%|█▏        | 49/422 [00:32<04:17,  1.45it/s]GeneCompass H5 stream:  12%|█▏        | 50/422 [00:32<04:13,  1.47it/s]GeneCompass H5 stream:  12%|█▏        | 51/422 [00:33<03:57,  1.56it/s]GeneCompass H5 stream:  12%|█▏        | 52/422 [00:34<03:59,  1.55it/s]GeneCompass H5 stream:  13%|█▎        | 53/422 [00:34<03:45,  1.64it/s]GeneCompass H5 stream:  13%|█▎        | 54/422 [00:35<03:49,  1.60it/s]GeneCompass H5 stream:  13%|█▎        | 55/422 [00:35<03:53,  1.57it/s]GeneCompass H5 stream:  13%|█▎        | 56/422 [00:36<03:56,  1.55it/s]GeneCompass H5 stream:  14%|█▎        | 57/422 [00:37<03:48,  1.59it/s]GeneCompass H5 stream:  14%|█▎        | 58/422 [00:37<03:39,  1.66it/s]GeneCompass H5 stream:  14%|█▍        | 59/422 [00:38<03:26,  1.76it/s]GeneCompass H5 stream:  14%|█▍        | 60/422 [00:38<03:41,  1.63it/s]GeneCompass H5 stream:  14%|█▍        | 61/422 [00:39<03:32,  1.70it/s]GeneCompass H5 stream:  15%|█▍        | 62/422 [00:40<03:34,  1.68it/s]GeneCompass H5 stream:  15%|█▍        | 63/422 [00:40<03:59,  1.50it/s]GeneCompass H5 stream:  15%|█▌        | 64/422 [00:41<03:56,  1.51it/s]GeneCompass H5 stream:  15%|█▌        | 65/422 [00:42<03:53,  1.53it/s]GeneCompass H5 stream:  16%|█▌        | 66/422 [00:42<03:49,  1.55it/s]GeneCompass H5 stream:  16%|█▌        | 67/422 [00:43<03:50,  1.54it/s]GeneCompass H5 stream:  16%|█▌        | 68/422 [00:44<03:45,  1.57it/s]GeneCompass H5 stream:  16%|█▋        | 69/422 [00:44<03:53,  1.51it/s]GeneCompass H5 stream:  17%|█▋        | 70/422 [00:45<03:50,  1.53it/s]GeneCompass H5 stream:  17%|█▋        | 71/422 [00:46<03:48,  1.54it/s]GeneCompass H5 stream:  17%|█▋        | 72/422 [00:46<04:09,  1.40it/s]GeneCompass H5 stream:  17%|█▋        | 73/422 [00:47<04:10,  1.39it/s]GeneCompass H5 stream:  18%|█▊        | 74/422 [00:48<04:03,  1.43it/s]GeneCompass H5 stream:  18%|█▊        | 75/422 [00:49<04:05,  1.42it/s]GeneCompass H5 stream:  18%|█▊        | 76/422 [00:49<04:08,  1.39it/s]GeneCompass H5 stream:  18%|█▊        | 77/422 [00:50<03:58,  1.45it/s]GeneCompass H5 stream:  18%|█▊        | 78/422 [00:51<03:48,  1.50it/s]GeneCompass H5 stream:  19%|█▊        | 79/422 [00:51<04:00,  1.43it/s]GeneCompass H5 stream:  19%|█▉        | 80/422 [00:52<03:37,  1.57it/s]GeneCompass H5 stream:  19%|█▉        | 81/422 [00:52<03:22,  1.68it/s]GeneCompass H5 stream:  19%|█▉        | 82/422 [00:53<03:19,  1.70it/s]GeneCompass H5 stream:  20%|█▉        | 83/422 [00:53<03:09,  1.79it/s]GeneCompass H5 stream:  20%|█▉        | 84/422 [00:54<03:14,  1.73it/s]GeneCompass H5 stream:  20%|██        | 85/422 [00:55<03:13,  1.74it/s]GeneCompass H5 stream:  20%|██        | 86/422 [00:55<03:13,  1.74it/s]GeneCompass H5 stream:  21%|██        | 87/422 [00:56<03:33,  1.57it/s]GeneCompass H5 stream:  21%|██        | 88/422 [00:57<03:31,  1.58it/s]GeneCompass H5 stream:  21%|██        | 89/422 [00:57<03:28,  1.59it/s]GeneCompass H5 stream:  21%|██▏       | 90/422 [00:58<03:31,  1.57it/s]GeneCompass H5 stream:  22%|██▏       | 91/422 [00:59<03:34,  1.54it/s]GeneCompass H5 stream:  22%|██▏       | 92/422 [00:59<03:40,  1.49it/s]GeneCompass H5 stream:  22%|██▏       | 93/422 [01:00<03:36,  1.52it/s]GeneCompass H5 stream:  22%|██▏       | 94/422 [01:01<03:45,  1.45it/s]GeneCompass H5 stream:  23%|██▎       | 95/422 [01:01<03:39,  1.49it/s]GeneCompass H5 stream:  23%|██▎       | 96/422 [01:02<03:35,  1.51it/s]GeneCompass H5 stream:  23%|██▎       | 97/422 [01:03<03:35,  1.51it/s]GeneCompass H5 stream:  23%|██▎       | 98/422 [01:03<03:36,  1.50it/s]GeneCompass H5 stream:  23%|██▎       | 99/422 [01:04<03:31,  1.53it/s]GeneCompass H5 stream:  24%|██▎       | 100/422 [01:05<03:36,  1.49it/s]GeneCompass H5 stream:  24%|██▍       | 101/422 [01:05<03:54,  1.37it/s]GeneCompass H5 stream:  24%|██▍       | 102/422 [01:06<03:51,  1.38it/s]GeneCompass H5 stream:  24%|██▍       | 103/422 [01:07<03:43,  1.43it/s]GeneCompass H5 stream:  25%|██▍       | 104/422 [01:07<03:38,  1.46it/s]GeneCompass H5 stream:  25%|██▍       | 105/422 [01:08<03:39,  1.44it/s]GeneCompass H5 stream:  25%|██▌       | 106/422 [01:09<03:31,  1.49it/s]GeneCompass H5 stream:  25%|██▌       | 107/422 [01:09<03:34,  1.47it/s]GeneCompass H5 stream:  26%|██▌       | 108/422 [01:10<03:35,  1.45it/s]GeneCompass H5 stream:  26%|██▌       | 109/422 [01:11<03:36,  1.44it/s]GeneCompass H5 stream:  26%|██▌       | 110/422 [01:11<03:21,  1.55it/s]GeneCompass H5 stream:  26%|██▋       | 111/422 [01:12<03:28,  1.49it/s]GeneCompass H5 stream:  27%|██▋       | 112/422 [01:13<03:20,  1.54it/s]GeneCompass H5 stream:  27%|██▋       | 113/422 [01:14<03:30,  1.47it/s]GeneCompass H5 stream:  27%|██▋       | 114/422 [01:14<03:12,  1.60it/s]GeneCompass H5 stream:  27%|██▋       | 115/422 [01:15<03:11,  1.60it/s]GeneCompass H5 stream:  27%|██▋       | 116/422 [01:15<03:19,  1.54it/s]GeneCompass H5 stream:  28%|██▊       | 117/422 [01:16<03:15,  1.56it/s]GeneCompass H5 stream:  28%|██▊       | 118/422 [01:16<03:02,  1.67it/s]GeneCompass H5 stream:  28%|██▊       | 119/422 [01:17<03:07,  1.62it/s]GeneCompass H5 stream:  28%|██▊       | 120/422 [01:18<03:11,  1.58it/s]GeneCompass H5 stream:  29%|██▊       | 121/422 [01:19<03:19,  1.51it/s]GeneCompass H5 stream:  29%|██▉       | 122/422 [01:19<03:15,  1.53it/s]GeneCompass H5 stream:  29%|██▉       | 123/422 [01:20<03:08,  1.58it/s]GeneCompass H5 stream:  29%|██▉       | 124/422 [01:20<03:10,  1.56it/s]GeneCompass H5 stream:  30%|██▉       | 125/422 [01:21<03:30,  1.41it/s]GeneCompass H5 stream:  30%|██▉       | 126/422 [01:22<03:19,  1.48it/s]GeneCompass H5 stream:  30%|███       | 127/422 [01:22<03:10,  1.55it/s]GeneCompass H5 stream:  30%|███       | 128/422 [01:23<03:00,  1.63it/s]GeneCompass H5 stream: 100%|██████████| 422/422 [01:23<00:00,  5.05it/s]
+GeneCompass H5 embedding: group=sEV, genes=2887, cosine_threshold=0.4000, binary_edges=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+GeneCompass edge prior: shape=(2887, 2887), nonzero=8334769
+Finished: sEV

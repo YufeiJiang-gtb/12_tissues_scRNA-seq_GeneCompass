@@ -1,0 +1,4 @@
+tissue,celltype,group1,group2,n_common_genes,ari,mean_best_jaccard
+Stomach,ALL,Young,Aged,2588,0.4059369980045081,0.4114239379970827
+Stomach,ALL,Young,sEV,2588,0.35329468876468645,0.39428987684362793
+Stomach,ALL,Aged,sEV,2588,0.3202834299659327,0.3080317606311491

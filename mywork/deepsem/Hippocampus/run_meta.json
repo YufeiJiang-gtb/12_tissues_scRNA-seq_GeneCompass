@@ -1,0 +1,27 @@
+{
+  "tissue": "Hippocampus",
+  "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Hippocampus.h5ad",
+  "embeddings_h5": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Hippocampus.h5",
+  "tf_csv": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/embedding_diff/results/Hippocampus_AY_top_genes.csv",
+  "target_csv": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/embedding_diff/results/Hippocampus_target_genes.csv",
+  "target_source": "target_csv",
+  "n_targets_requested": 3000,
+  "n_targets_actual": 2721,
+  "n_tf": 260,
+  "n_nodes": 2887,
+  "net_file": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/tf_target_pairs.csv",
+  "data_files": {
+    "Young": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_Young.h5ad",
+    "Aged": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_Aged.h5ad",
+    "sEV": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Hippocampus/data/Hippocampus_sEV.h5ad"
+  },
+  "groups": [
+    "Young",
+    "Aged",
+    "sEV"
+  ],
+  "max_cells": null,
+  "top_pairs": 500000,
+  "cosine_threshold": 0.4,
+  "keep_negative_edges": true
+}

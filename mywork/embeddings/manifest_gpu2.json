@@ -1,0 +1,104 @@
+{
+  "h5ad_dir": "/home/s502025300013/single_cell/aging/h5ad",
+  "checkpoint": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/outputs/continue_GeneCompass_Base_merged/checkpoint-16515",
+  "token_dict": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/prior_knowledge/human_mouse_tokens.pickle",
+  "output_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings",
+  "target_cells": 27000,
+  "min_per_stratum": 0,
+  "created": "2026-12-07T21:58:58",
+  "files": [
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Fat.h5",
+      "n_cells": 24423,
+      "n_positions": 21659465,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Fat",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Fat.h5ad",
+      "elapsed_sec": 3941.25,
+      "skipped": false,
+      "n_obs_original": 24423,
+      "n_obs_selected": 24423,
+      "n_obs_used": 24423,
+      "group_counts": {
+        "sEV": 9342,
+        "Aged": 10445,
+        "Young": 4636
+      },
+      "abbreviation_counts": {
+        "DC": 997,
+        "TC": 8480,
+        "Adipo": 760,
+        "FAP/Fib": 751,
+        "BC": 9118,
+        "Macro": 665,
+        "NAC": 148,
+        "Plasma": 2351,
+        "Endo": 254,
+        "P-BC": 899
+      }
+    },
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Heart.h5",
+      "n_cells": 27000,
+      "n_positions": 13914266,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Heart",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Heart.h5ad",
+      "elapsed_sec": 2735.23,
+      "skipped": false,
+      "n_obs_original": 27387,
+      "n_obs_selected": 27000,
+      "n_obs_used": 27000,
+      "group_counts": {
+        "sEV": 8711,
+        "Aged": 10266,
+        "Young": 8023
+      },
+      "abbreviation_counts": {
+        "Endo": 5776,
+        "Macro": 3969,
+        "Endocardial": 2342,
+        "Cardiomyo": 3240,
+        "Peri": 1828,
+        "FAP/Fib": 9122,
+        "BC": 124,
+        "Epicardial": 321,
+        "TC": 203,
+        "PC": 75
+      }
+    },
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Hippocampus.h5",
+      "n_cells": 27000,
+      "n_positions": 25562654,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Hippocampus",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Hippocampus.h5ad",
+      "elapsed_sec": 4642.28,
+      "skipped": false,
+      "n_obs_original": 28621,
+      "n_obs_selected": 27000,
+      "n_obs_used": 27000,
+      "group_counts": {
+        "sEV": 8188,
+        "Aged": 8852,
+        "Young": 9960
+      },
+      "abbreviation_counts": {
+        "DG": 4505,
+        "CA": 6898,
+        "Microglia": 982,
+        "E/I-Neuron": 6541,
+        "Interneuron": 2759,
+        "Astro": 1322,
+        "Oligo": 3058,
+        "OPC": 769,
+        "Stromal": 166
+      }
+    }
+  ],
+  "failures": []
+}

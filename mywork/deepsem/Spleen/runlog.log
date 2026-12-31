@@ -1,0 +1,44 @@
+nohup: ignoring input
+H5 symbols       : 16092
+TF total         : 443
+TF in H5         : 443
+h5ad shape       : (28971, 20115)
+H5 genes in h5ad : 16092
+Target CSV       : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/embedding_diff/results/Spleen_target_genes.csv
+Target total     : 3000
+Target in H5+h5ad : 2554
+TF selected      : 443
+Nodes total      : 2890
+TF-target pairs  : 1279827 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Spleen/tf_target_pairs.csv
+group Young cells=6378 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Spleen/data/Spleen_Young.h5ad
+group Aged  cells=12111 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Spleen/data/Spleen_Aged.h5ad
+group sEV   cells=10482 -> /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Spleen/data/Spleen_sEV.h5ad
+
+##########################################################################################
+Training DeepSEM: Spleen / Young
+data_file : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Spleen/data/Spleen_Young.h5ad
+net_file  : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Spleen/tf_target_pairs.csv
+save_name : /home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Spleen/grn/Spleen_Young
+n_epochs  : 400
+##########################################################################################
+dir exist
+GeneCompass H5 stream:   0%|          | 0/422 [00:00<?, ?it/s]GeneCompass H5 stream:  78%|███████▊  | 330/422 [00:00<00:00, 517.54it/s]GeneCompass H5 stream:  78%|███████▊  | 330/422 [00:19<00:00, 517.54it/s]GeneCompass H5 stream:  82%|████████▏ | 345/422 [00:20<00:06, 12.35it/s] GeneCompass H5 stream:  82%|████████▏ | 346/422 [00:20<00:06, 11.68it/s]GeneCompass H5 stream:  82%|████████▏ | 346/422 [00:40<00:06, 11.68it/s]GeneCompass H5 stream:  86%|████████▌ | 363/422 [00:40<00:12,  4.65it/s]GeneCompass H5 stream:  86%|████████▋ | 364/422 [00:41<00:12,  4.54it/s]GeneCompass H5 stream:  89%|████████▉ | 376/422 [00:53<00:15,  2.94it/s]GeneCompass H5 stream:  89%|████████▉ | 377/422 [00:55<00:16,  2.68it/s]GeneCompass H5 stream:  91%|█████████ | 385/422 [01:03<00:17,  2.09it/s]GeneCompass H5 stream:  92%|█████████▏| 390/422 [01:08<00:17,  1.80it/s]GeneCompass H5 stream:  93%|█████████▎| 394/422 [01:13<00:17,  1.58it/s]GeneCompass H5 stream:  94%|█████████▍| 397/422 [01:16<00:16,  1.48it/s]GeneCompass H5 stream:  95%|█████████▍| 399/422 [01:18<00:16,  1.42it/s]GeneCompass H5 stream:  95%|█████████▌| 401/422 [01:20<00:15,  1.33it/s]GeneCompass H5 stream:  95%|█████████▌| 402/422 [01:21<00:15,  1.30it/s]GeneCompass H5 stream:  95%|█████████▌| 403/422 [01:22<00:15,  1.26it/s]GeneCompass H5 stream:  96%|█████████▌| 404/422 [01:23<00:15,  1.20it/s]GeneCompass H5 stream:  96%|█████████▌| 405/422 [01:24<00:14,  1.15it/s]GeneCompass H5 stream:  96%|█████████▌| 406/422 [01:25<00:14,  1.12it/s]GeneCompass H5 stream:  96%|█████████▋| 407/422 [01:26<00:14,  1.07it/s]GeneCompass H5 stream:  97%|█████████▋| 408/422 [01:27<00:13,  1.06it/s]GeneCompass H5 stream:  97%|█████████▋| 409/422 [01:28<00:12,  1.08it/s]GeneCompass H5 stream:  97%|█████████▋| 410/422 [01:29<00:10,  1.10it/s]GeneCompass H5 stream:  97%|█████████▋| 411/422 [01:30<00:09,  1.11it/s]GeneCompass H5 stream:  98%|█████████▊| 412/422 [01:31<00:09,  1.07it/s]GeneCompass H5 stream:  98%|█████████▊| 413/422 [01:32<00:08,  1.05it/s]GeneCompass H5 stream:  98%|█████████▊| 414/422 [01:33<00:07,  1.05it/s]GeneCompass H5 stream:  98%|█████████▊| 415/422 [01:34<00:06,  1.04it/s]GeneCompass H5 stream:  99%|█████████▊| 416/422 [01:35<00:05,  1.09it/s]GeneCompass H5 stream:  99%|█████████▉| 417/422 [01:36<00:04,  1.04it/s]GeneCompass H5 stream:  99%|█████████▉| 418/422 [01:37<00:04,  1.01s/it]GeneCompass H5 stream:  99%|█████████▉| 419/422 [01:38<00:02,  1.04it/s]GeneCompass H5 stream: 100%|█████████▉| 420/422 [01:39<00:01,  1.01it/s]GeneCompass H5 stream: 100%|█████████▉| 421/422 [01:40<00:00,  1.04it/s]GeneCompass H5 stream: 100%|██████████| 422/422 [01:40<00:00,  1.12it/s]GeneCompass H5 stream: 100%|██████████| 422/422 [01:40<00:00,  4.18it/s]
+GeneCompass H5 embedding: group=Young, genes=2890, cosine_threshold=0.4000, binary_edges=8352100
+/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/downstream_tasks/grn_inference/DeepSEM-master/Model.py:200: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  adj_normalized = Tensor(np.eye(adj.shape[0])) - (adj.transpose(0, 1))
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100
+GeneCompass edge prior: shape=(2890, 2890), nonzero=8352100

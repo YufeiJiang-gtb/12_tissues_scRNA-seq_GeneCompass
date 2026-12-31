@@ -1,0 +1,36 @@
+nohup python get_embedding.py \
+  --names Colon \
+  --device cuda:0 \
+  --batch_size 64 \
+  --manifest_name manifest_gpu0_Colon.json \
+  > mywork/embeddings/logs/Colon.log 2>&1 &
+
+nohup python get_embedding.py \
+  --names Kidney,Lung,Spleen \
+  --device cuda:0 \
+  --batch_size 64 \
+  --manifest_name manifest_gpu0.json \
+  > mywork/embeddings/logs/gpu0.log 2>&1 &
+
+nohup python get_embedding.py \
+  --names Stomach,Testis,Thymus \
+  --device cuda:1 \
+  --batch_size 64 \
+  --manifest_name manifest_gpu1.json \
+  > mywork/embeddings/logs/gpu1.log 2>&1 &
+
+nohup python get_embedding.py \
+  --names Fat,Heart,Hippocampus \
+  --device cuda:2 \
+  --batch_size 64 \
+  --manifest_name manifest_gpu2.json \
+  --median_dict "scdata/dict/mouse_gene_median_sn.pickle" \
+  > mywork/embeddings/logs/gpu2.log 2>&1 &
+
+nohup python get_embedding.py \
+  --names Liver,Muscle \
+  --device cuda:3 \
+  --batch_size 64 \
+  --manifest_name manifest_gpu3.json \
+  --median_dict "scdata/dict/mouse_gene_median_sn.pickle" \
+  > mywork/embeddings/logs/gpu3.log 2>&1 &

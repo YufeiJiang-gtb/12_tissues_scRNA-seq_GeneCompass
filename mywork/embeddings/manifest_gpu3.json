@@ -1,0 +1,69 @@
+{
+  "h5ad_dir": "/home/s502025300013/single_cell/aging/h5ad",
+  "checkpoint": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/outputs/continue_GeneCompass_Base_merged/checkpoint-16515",
+  "token_dict": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/prior_knowledge/human_mouse_tokens.pickle",
+  "output_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings",
+  "target_cells": 27000,
+  "min_per_stratum": 0,
+  "created": "2026-12-07T20:58:13",
+  "files": [
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Liver.h5",
+      "n_cells": 27000,
+      "n_positions": 25851923,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Liver",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Liver.h5ad",
+      "elapsed_sec": 4749.83,
+      "skipped": false,
+      "n_obs_original": 37181,
+      "n_obs_selected": 27000,
+      "n_obs_used": 27000,
+      "group_counts": {
+        "sEV": 9580,
+        "Aged": 10996,
+        "Young": 6424
+      },
+      "abbreviation_counts": {
+        "Hepato": 10884,
+        "TC": 1230,
+        "HSC": 5094,
+        "Kupffer": 4737,
+        "Endo": 3097,
+        "BC": 807,
+        "Stromal": 272,
+        "MD-Macro": 844,
+        "Plasma": 35
+      }
+    },
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Muscle.h5",
+      "n_cells": 27000,
+      "n_positions": 15441428,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Muscle",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Muscle.h5ad",
+      "elapsed_sec": 2833.35,
+      "skipped": false,
+      "n_obs_original": 29669,
+      "n_obs_selected": 27000,
+      "n_obs_used": 27000,
+      "group_counts": {
+        "sEV": 9353,
+        "Aged": 8052,
+        "Young": 9595
+      },
+      "abbreviation_counts": {
+        "Myofib": 21322,
+        "Endo": 977,
+        "FAP/Fib": 3800,
+        "Macro": 549,
+        "Adipo": 62,
+        "SMC": 290
+      }
+    }
+  ],
+  "failures": []
+}

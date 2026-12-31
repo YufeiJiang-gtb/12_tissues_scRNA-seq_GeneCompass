@@ -1,0 +1,118 @@
+{
+  "h5ad_dir": "/home/s502025300013/single_cell/aging/h5ad",
+  "checkpoint": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/outputs/continue_GeneCompass_Base_merged/checkpoint-16515",
+  "token_dict": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/prior_knowledge/human_mouse_tokens.pickle",
+  "output_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings",
+  "target_cells": 27000,
+  "min_per_stratum": 0,
+  "created": "2026-12-07T22:50:15",
+  "files": [
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Kidney.h5",
+      "n_cells": 26027,
+      "n_positions": 25465052,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Kidney",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Kidney.h5ad",
+      "elapsed_sec": 4973.1,
+      "skipped": false,
+      "n_obs_original": 26027,
+      "n_obs_selected": 26027,
+      "n_obs_used": 26027,
+      "group_counts": {
+        "sEV": 8209,
+        "Aged": 9565,
+        "Young": 8253
+      },
+      "abbreviation_counts": {
+        "PT": 17940,
+        "Macro": 1217,
+        "BC": 174,
+        "TC": 1034,
+        "DC": 502,
+        "DT": 2293,
+        "Podo": 866,
+        "CD-PC": 555,
+        "Endo": 866,
+        "Stromal": 203,
+        "Neutro": 270,
+        "Plasma": 85,
+        "PC": 22
+      }
+    },
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Lung.h5",
+      "n_cells": 24721,
+      "n_positions": 24160396,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Lung",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Lung.h5ad",
+      "elapsed_sec": 4708.99,
+      "skipped": false,
+      "n_obs_original": 24721,
+      "n_obs_selected": 24721,
+      "n_obs_used": 24721,
+      "group_counts": {
+        "sEV": 5226,
+        "Aged": 8915,
+        "Young": 10580
+      },
+      "abbreviation_counts": {
+        "Mono": 1948,
+        "BC": 3780,
+        "Endo": 2449,
+        "TC": 4117,
+        "AM": 5335,
+        "Neutro": 2881,
+        "FAP/Fib": 966,
+        "DC": 685,
+        "Macro": 638,
+        "NK": 874,
+        "Alveolar": 773,
+        "Ciliated": 66,
+        "PC": 140,
+        "Plasma": 53,
+        "LipoFib": 16
+      }
+    },
+    {
+      "output_path": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Spleen.h5",
+      "n_cells": 27000,
+      "n_positions": 29020512,
+      "hidden_size": 768,
+      "dtype": "float16",
+      "tissue": "Spleen",
+      "h5ad": "/home/s502025300013/single_cell/aging/h5ad/Spleen.h5ad",
+      "elapsed_sec": 5211.76,
+      "skipped": false,
+      "n_obs_original": 28971,
+      "n_obs_selected": 27000,
+      "n_obs_used": 27000,
+      "group_counts": {
+        "sEV": 9771,
+        "Aged": 11288,
+        "Young": 5941
+      },
+      "abbreviation_counts": {
+        "BC": 10346,
+        "TC": 5854,
+        "P-BC": 419,
+        "Plasma": 935,
+        "Macro": 745,
+        "NK": 697,
+        "Neutro": 3782,
+        "Mono": 811,
+        "DC": 1152,
+        "P-Mono": 371,
+        "Myeloblast": 433,
+        "Endo": 89,
+        "Erythroid": 117,
+        "P-Neutro": 844,
+        "P-Ery": 405
+      }
+    }
+  ],
+  "failures": []
+}

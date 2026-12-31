@@ -1,0 +1,29 @@
+{
+  "h5_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings",
+  "output_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Muscle/network_topology_diff",
+  "groups": [
+    "Young",
+    "Aged",
+    "sEV"
+  ],
+  "network_source_requested": "deepsem",
+  "network_source_effective": "deepsem",
+  "edge_mode": "top_pairs",
+  "edge_top_pairs": 500000,
+  "edge_pair_mode": "full",
+  "edge_topk": 10,
+  "edge_quantile": 0.01,
+  "min_edge_weight": 0.0,
+  "deepsem_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Muscle/grn",
+  "deepsem_min_cosine": -1.0,
+  "deepsem_weight_mode": "deepsem",
+  "min_cells": 20,
+  "celltype": null,
+  "celltype_field": "abbreviations",
+  "module_resolution": 1.0,
+  "module_match_metric": "jaccard",
+  "node_list": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/deepsem/Muscle/selected_genes.txt",
+  "n_tissues": 1,
+  "n_gene_rows": 8790,
+  "created": "2026-12-28 09:20:45"
+}

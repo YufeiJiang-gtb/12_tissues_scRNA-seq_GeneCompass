@@ -1,0 +1,28 @@
+{
+  "h5_dir": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings",
+  "group1": "Young",
+  "group2": "Aged",
+  "mode": "all",
+  "metric": "cosine",
+  "cosine_direction": "low",
+  "celltype_field": "abbreviations",
+  "min_cells": 20,
+  "n_perm": 1000,
+  "normalize": false,
+  "in_memory": true,
+  "files": [
+    {
+      "tissue": "Colon",
+      "h5": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/Colon.h5",
+      "output": "/home/s502025300013/single_cell/aging/GeneCompass/GeneCompass-main/mywork/embeddings/embedding_diff/cosine/Colon_Young_vs_Aged_cosine.csv",
+      "rows": 11047,
+      "significant_fdr_0.05": 10631,
+      "significant_by_metric": {
+        "cosine": 10631
+      },
+      "elapsed_sec": 931.61,
+      "skipped": false
+    }
+  ],
+  "created": "2026-12-08 19:23:51"
+}
